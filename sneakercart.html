@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Your Cart — SneakerStore</title>
+  <link rel="stylesheet" href="sneaker.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">
+      <h1>Your <span>Cart</span></h1>
+      <p class="tag">Review items & proceed to checkout</p>
+    </div>
+    <nav class="nav-right">
+      <a class="cart-link" href="index.html">← Back to Shop</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section id="cart-items-container">
+      <div id="cart-items"></div>
+      <h2 id="total">Total: ₹0</h2>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="year"></span> SneakerStore — Thanks for Shopping!</p>
+  </footer>
+
+  <script src="sneaker.js"></script>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

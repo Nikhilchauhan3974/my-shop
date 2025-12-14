@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sneaker Shop — Premium Footwear Collection</title>
+  <link rel="stylesheet" href="sneaker.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">
+      <h1>Sneaker<span>Store</span></h1>
+      <p class="tag">Comfort • Style • Street</p>
+    </div>
+
+    <nav class="nav-right">
+      <a class="cart-link" href="auth.html">👤 Login</a>
+      <a class="cart-link" href="sneakercart.html" id="cart-badge">
+        🛒 Cart <span id="cart-count">0</span>
+      </a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h2>Fresh Drops — Handpicked Sneakers</h2>
+      <p>Shop the latest looks. Free delivery on orders over ₹4,999.</p>
+    </section>
+
+    <!-- Running & Sports Section -->
+    <section class="product-section">
+      <h2 class="section-title">⚡ Running & Sports</h2>
+      <div class="product-grid">
+        <article class="product-card">
+          <img src="https://assets.myntassets.com/w_412,q_30,dpr_3,fl_progressive,f_webp/assets/images/26209124/2023/12/4/f697e3df-ea3d-4be8-a8ef-9b913542f85d1701662942330ASIANMenWhiteFashion1.jpg"
+               alt="Classic White Fashion Sneaker" loading="lazy">
+          <h3>Classic White Runner</h3>
+          <p class="price">₹2,000</p>
+          <button onclick="addToCart('Classic White Runner', 2000, 'https://assets.myntassets.com/w_412,q_30,dpr_3,fl_progressive,f_webp/assets/images/26209124/2023/12/4/f697e3df-ea3d-4be8-a8ef-9b913542f85d1701662942330ASIANMenWhiteFashion1.jpg');">Add to Cart</button>
+        </article>
+
+        <article class="product-card">
+          <img src="https://www.samedelman.com/blob/product-images/99900/ec/02/08478/ec0208478_pair_large.jpg"
+               alt="Premium Sport Sneaker" loading="lazy">
+          <h3>Premium Sport Elite</h3>
+          <p class="price">₹2,600</p>
+          <button onclick="addToCart('Premium Sport Elite', 2600, 'https://www.samedelman.com/blob/product-images/99900/ec/02/08478/ec0208478_pair_large.jpg');">Add to Cart</button>
+        </article>
+
+        <article class="product-card">
+          <img src="https://5.imimg.com/data5/ANDROID/Default/2021/11/EV/RX/DT/141504722/img-20211108-wa0034-jpg-500x500.jpg"
+               alt="High Performance Runner" loading="lazy">
+          <h3>Performance Runner</h3>
+          <p class="price">₹3,500</p>
+          <button onclick="addToCart('Performance Runner', 3500, 'https://5.imimg.com/data5/ANDROID/Default/2021/11/EV/RX/DT/141504722/img-20211108-wa0034-jpg-500x500.jpg');">Add to Cart</button>
+        </article>
+
+        <article class="product-card">
+          <img src="https://image.made-in-china.com/202f0j00NEbcohOqAsgQ/High-Quality-Actual-Combat-Leather-Top-Basketball-Shoes-Fashion-Trend-Sneakers-Zapatillas-Original.webp"
+               alt="Basketball Pro Sneaker" loading="lazy">
+          <h3>Basketball Pro</h3>
+          <p class="price">₹4,000</p>
+          <button onclick="addToCart('Basketball Pro', 4000, 'https://image.made-in-china.com/202f0j00NEbcohOqAsgQ/High-Quality-Actual-Combat-Leather-Top-Basketball-Shoes-Fashion-Trend-Sneakers-Zapatillas-Original.webp');">Add to Cart</button>
+        </article>
+      </div>
+    </section>
+
+    <!-- Casual & Lifestyle Section -->
+    <section class="product-section">
+      <h2 class="section-title">👟 Casual & Lifestyle</h2>
+      <div class="product-grid">
+        <article class="product-card">
+          <img src="https://fausto.in/cdn/shop/products/FST_FOBWC-1503_GOLDEN_1-1_MOOD_6611f676-23f5-4eb0-bd7b-c527c4123b70_400x.jpg?v=1679576984"
+               alt="Golden Casual Sneaker" loading="lazy">
+          <h3>Golden Casual Pro</h3>
+          <p class="price">₹2,200</p>
+          <button onclick="addToCart('Golden Casual Pro', 2200, 'https://fausto.in/cdn/shop/products/FST_FOBWC-1503_GOLDEN_1-1_MOOD_6611f676-23f5-4eb0-bd7b-c527c4123b70_400x.jpg?v=1679576984');">Add to Cart</button>
+        </article>
+
+        <article class="product-card">
+          <img src="https://www.samedelman.com/blob/product-images/99900/ec/02/08698/ec0208698_pair_large.jpg"
+               alt="Comfort Lifestyle Sneaker" loading="lazy">
+          <h3>Comfort Lifestyle</h3>
+          <p class="price">₹2,800</p>
+          <button onclick="addToCart('Comfort Lifestyle', 2800, 'https://www.samedelman.com/blob/product-images/99900/ec/02/08698/ec0208698_pair_large.jpg');">Add to Cart</button>
+        </article>
+
+        <article class="product-card">
+          <img src="https://www.jiomart.com/images/product/original/rv02e1nckh/scettro-black-lifestyle-trendy-comfortable-lightweight-outdoor-daily-wear-sneakers-for-women-and-girls-product-images-rv02e1nckh-0-202209081554.jpg?im=Resize=(1000,1000)"
+               alt="Black Trendy Sneaker" loading="lazy">
+          <h3>Black Trendy Edition</h3>
+          <p class="price">₹3,000</p>
+          <button onclick="addToCart('Black Trendy Edition', 3000, 'https://www.jiomart.com/images/product/original/rv02e1nckh/scettro-black-lifestyle-trendy-comfortable-lightweight-outdoor-daily-wear-sneakers-for-women-and-girls-product-images-rv02e1nckh-0-202209081554.jpg?im=Resize=(1000,1000)');">Add to Cart</button>
+        </article>
+      </div>
+    </section>
+
+    <!-- Street & Fashion Section -->
+    <section class="product-section">
+      <h2 class="section-title">🔥 Street & Fashion</h2>
+      <div class="product-grid">
+        <article class="product-card">
+          <img src="https://img.tatacliq.com/images/i17//437Wx649H/MP000000018869727_437Wx649H_202405170753331.jpeg"
+               alt="Urban Street Sneaker" loading="lazy">
+          <h3>Urban Street Max</h3>
+          <p class="price">₹2,500</p>
+          <button onclick="addToCart('Urban Street Max', 2500, 'https://img.tatacliq.com/images/i17//437Wx649H/MP000000018869727_437Wx649H_202405170753331.jpeg');">Add to Cart</button>
+        </article>
+
+        <article class="product-card">
+          <img src="https://i.etsystatic.com/18363295/r/il/af135f/3652928925/il_570xN.3652928925_t7ac.jpg"
+               alt="Retro Classic Sneaker" loading="lazy">
+          <h3>Retro Classic Vibe</h3>
+          <p class="price">₹3,200</p>
+          <button onclick="addToCart('Retro Classic Vibe', 3200, 'https://i.etsystatic.com/18363295/r/il/af135f/3652928925/il_570xN.3652928925_t7ac.jpg');">Add to Cart</button>
+        </article>
+
+        <article class="product-card">
+          <img src="https://t4.ftcdn.net/jpg/04/42/54/79/360_F_442547913_tWYOcGkO06Vbo30KOvrOPte5JqDHVWmR.jpg"
+               alt="Fashion Forward Sneaker" loading="lazy">
+          <h3>Fashion Forward</h3>
+          <p class="price">₹3,800</p>
+          <button onclick="addToCart('Fashion Forward', 3800, 'https://t4.ftcdn.net/jpg/04/42/54/79/360_F_442547913_tWYOcGkO06Vbo30KOvrOPte5JqDHVWmR.jpg');">Add to Cart</button>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="year"></span> SneakerStore — Built with ❤️ for Sneaker Lovers</p>
+  </footer>
+
+  <script src="sneaker.js"></script>
+  <script>
+    // Update year dynamically
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
